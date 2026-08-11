@@ -16,7 +16,12 @@
       <div class="nav-actions">
         <a href="https://mail.google.com/">Gmail</a>
         <a href="https://images.google.com/">Images</a>
-        <button class="apps-button" type="button" aria-label="Google Apps">
+        <button
+          class="apps-button"
+          type="button"
+          aria-label="Google Apps"
+          data-tooltip="Google Apps"
+        >
           <img
             src="https://img.icons8.com/?size=100&id=i5awsrw7V2Qr&format=png&color=ffffff"
             class="apps-icon"
@@ -27,6 +32,7 @@
           class="profile-button"
           type="button"
           aria-label="Google Account"
+          data-tooltip="Google Account"
         >
           <span>D</span>
         </button>
@@ -46,15 +52,31 @@
               alt=""
             />
           </button>
-          <img src="/assets/images/search_by_image.png" class="search-image-icon" alt="" />
-          <span class="ai-mode">
+          <button
+            class="search-image-button"
+            type="button"
+            aria-label="Search by image"
+            data-tooltip="Search by image"
+          >
+            <img
+              src="/assets/images/search_by_image.png"
+              class="search-image-icon"
+              alt=""
+            />
+          </button>
+          <button
+            class="ai-mode"
+            type="button"
+            aria-label="AI Mode"
+            data-tooltip="Search with AI Mode"
+          >
             <img
               src="https://img.icons8.com/?size=100&id=7695&format=png&color=ffffff"
               class="apps-icon"
-              alt="AI mode"
+              alt=""
             />
-            AI Mode
-          </span>
+            <span>AI Mode</span>
+          </button>
         </div>
         <div class="google-buttons">
           <button>Google Search</button>
